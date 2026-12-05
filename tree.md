@@ -1,5 +1,3 @@
-# درخت مخزن Editor2
-
 ```text
 Alfa-Code/
 ├── .gitignore
